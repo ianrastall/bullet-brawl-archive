@@ -176,3 +176,5 @@ bullet-brawl_2026-10-24.pgn: 4141
 bullet-brawl_2026-10-31.pgn: 4497
 bullet-brawl_2026-11-07.pgn: 4270
 bullet-brawl_2026-11-14.pgn: 4243
+bullet-brawl_2026-11-21.pgn: 4099
+bullet-brawl_2026-11-28.pgn: 3512
